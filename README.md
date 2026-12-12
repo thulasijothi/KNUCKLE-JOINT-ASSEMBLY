@@ -72,3 +72,4 @@ The single eye is placed between the two arms of the fork. The knuckle pin is in
 **9. RESULT:**
 
 Thus, the knuckle joint was successfully designed and modelled using Autodesk Fusion 360. The individual components were created and assembled to form a complete knuckle joint.
+<img width="959" height="504" alt="image" src="https://github.com/user-attachments/assets/5554d519-5a49-4fd7-bbd7-b2a8430dd358" />
