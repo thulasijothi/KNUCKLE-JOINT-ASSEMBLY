@@ -4,6 +4,7 @@
 **1. AIM:**
 
 To model a knuckle joint using Fusion 360 and study its construction and assembly.
+
 Name : THULASI J
 
 Reg No: 212224250020
